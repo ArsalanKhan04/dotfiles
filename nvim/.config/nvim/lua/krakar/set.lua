@@ -1,3 +1,5 @@
+vim.g.python3_host_prog = vim.fn.expand("~/.venvs/nvim/bin/python3")
+
 vim.opt.nu = true
 vim.opt.relativenumber = true
 
