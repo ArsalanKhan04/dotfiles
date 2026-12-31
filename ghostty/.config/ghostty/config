@@ -1,0 +1,5 @@
+theme = Catppuccin Macchiato
+font-family = JetBrainsMono Nerd Font
+macos-option-as-alt = true
+background-opacity = 0.9
+window-save-state = always
