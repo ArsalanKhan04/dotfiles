@@ -131,7 +131,6 @@ require("lazy").setup({
         cmd = {
           "clangd",
           "--background-index",
-          "--compile-commands-dir=~/Files/opensource/libreoffice/",
           "--log=verbose",
           "--all-scopes-completion",
         },
